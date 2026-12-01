@@ -21,7 +21,7 @@
 <text x="697" y="201" fill="#9b9b9b" font-size="11" font-family="Arial">Sep</text>
 <text x="765" y="201" fill="#9b9b9b" font-size="11" font-family="Arial">Oct</text>
 <text x="850" y="201" fill="#9b9b9b" font-size="11" font-family="Arial">Nov</text>
-<rect x="34" y="82" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Dec 1, 2025</title></rect>
+<text x="918" y="201" fill="#9b9b9b" font-size="11" font-family="Arial">Dec</text>
 <rect x="34" y="99" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Dec 2, 2025</title></rect>
 <rect x="34" y="116" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Dec 3, 2025</title></rect>
 <rect x="34" y="133" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Dec 4, 2025</title></rect>
@@ -386,6 +386,7 @@
 <rect x="901" y="167" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Nov 28, 2026</title></rect>
 <rect x="918" y="65" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Nov 29, 2026</title></rect>
 <rect x="918" y="82" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Nov 30, 2026</title></rect>
+<rect x="918" y="99" width="13" height="13" rx="3" fill="#161b22"><title>0 submissions on Dec 1, 2026</title></rect>
 <text x="20" y="225" fill="#8b8b8b" font-size="11" font-family="Arial">Less</text>
 <rect x="53" y="214" width="12" height="12" rx="3" fill="#161b22"/>
 <rect x="71" y="214" width="12" height="12" rx="3" fill="#0e4429"/>
