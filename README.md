@@ -20,7 +20,7 @@
 
 | 🧩 Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best Streak |
 |---:|---:|---:|---:|---:|---:|
-| **122** | **95** | **25** | **2** | **4 days** | **18 days** |
+| **123** | **96** | **25** | **2** | **5 days** | **18 days** |
 
 ---
 
@@ -29,21 +29,21 @@
 
 | Metric | Value |
 |---|---:|
-| 🧩 **Problems Solved** | **122** |
-| 🟢 Easy | 95 / 978 |
+| 🧩 **Problems Solved** | **123** |
+| 🟢 Easy | 96 / 978 |
 | 🟡 Medium | 25 / 2,155 |
 | 🔴 Hard | 2 / 996 |
-| 🎯 Acceptance Rate | **78.1%** |
-| 🔥 Current Streak | **4 days** |
+| 🎯 Acceptance Rate | **78.2%** |
+| 🔥 Current Streak | **5 days** |
 | 🏆 Longest Streak | **18 days** |
-| 📅 Active Days | **68** |
-| 📁 Problems in Repository | **48** |
+| 📅 Active Days | **69** |
+| 📁 Problems in Repository | **49** |
 
 ### Difficulty Progress
 
 | Difficulty | Progress | Completion |
 |---|---|---:|
-| 🟢 Easy | `██░░░░░░░░░░░░░░░░░░░░░░` | 9.7% |
+| 🟢 Easy | `██░░░░░░░░░░░░░░░░░░░░░░` | 9.8% |
 | 🟡 Medium | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1.2% |
 | 🔴 Hard | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0.2% |
 
@@ -60,6 +60,7 @@
 
 | Problem | Difficulty | Date |
 |---|---|---|
+| [1844. Maximum Number of Balls in a Box](./1844-maximum-number-of-balls-in-a-box) | 🟢 Easy | 2026-12-05 |
 | [1604. Least Number of Unique Integers after K Removals](./1604-least-number-of-unique-integers-after-k-removals) | 🟡 Medium | 2026-11-04 |
 | [4116. Minimum Moves to Equal Array Elements III](./4116-minimum-moves-to-equal-array-elements-iii) | 🟢 Easy | 2026-11-03 |
 | [908. Middle of the Linked List](./908-middle-of-the-linked-list) | 🟢 Easy | 2026-10-24 |
@@ -69,11 +70,10 @@
 | [203. Remove Linked List Elements](./203-remove-linked-list-elements) | 🟢 Easy | 2026-10-15 |
 | [18. 4Sum](./18-4sum) | 🟡 Medium | 2026-10-13 |
 | [11. Container With Most Water](./11-container-with-most-water) | 🟡 Medium | 2026-10-12 |
-| [15. 3Sum](./15-3sum) | 🟡 Medium | 2026-10-12 |
 
 ## 🧩 Problems Solved
 
-### 🟢 Easy (31)
+### 🟢 Easy (32)
 
 | # | Problem | Topics | Solution | Date |
 |---:|---|---|---|---|
@@ -97,6 +97,7 @@
 | 1444 | **Number of Steps to Reduce a Number to Zero** | Math, Bit Manipulation | [Open](./1444-number-of-steps-to-reduce-a-number-to-zero) | 2026-09-27 |
 | 1482 | **How Many Numbers Are Smaller Than the Current Number** | Array, Hash Table, Sorting, Counting Sort | [Open](./1482-how-many-numbers-are-smaller-than-the-current-number) | 2026-10-12 |
 | 1833 | **Find the Highest Altitude** | Array, Prefix Sum | [Open](./1833-find-the-highest-altitude) | 2026-09-28 |
+| 1844 | **Maximum Number of Balls in a Box** | Hash Table, Math, Counting | [Open](./1844-maximum-number-of-balls-in-a-box) | 2026-12-05 |
 | 1950 | **Sign of the Product of an Array** | Array, Math | [Open](./1950-sign-of-the-product-of-an-array) | 2026-09-28 |
 | 2210 | **Find Target Indices After Sorting Array** | Array, Binary Search, Sorting | [Open](./2210-find-target-indices-after-sorting-array) | 2026-10-19 |
 | 2427 | **First Letter to Appear Twice** | Hash Table, String, Bit Manipulation, Counting | [Open](./2427-first-letter-to-appear-twice) | 2026-09-27 |
@@ -144,12 +145,12 @@
 | Array | 31 |
 | Two Pointers | 12 |
 | Sorting | 11 |
+| Math | 11 |
+| Hash Table | 11 |
 | String | 10 |
-| Math | 10 |
-| Hash Table | 10 |
 | Binary Search | 8 |
 | Bit Manipulation | 7 |
-| Counting | 4 |
+| Counting | 5 |
 | Greedy | 3 |
 | Stack | 3 |
 | Recursion | 3 |
@@ -161,7 +162,7 @@
 
 | Language | Solutions |
 |---|---:|
-| Java | 46 |
+| Java | 47 |
 | Python | 1 |
 
 ## 📅 Last 30 Days
@@ -197,7 +198,7 @@
 | 2026-12-02 | 2 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
-| 2026-12-05 | 0 |
+| 2026-12-05 | 1 |
 
 ---
 
@@ -212,6 +213,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 05 Dec 2026, 01:11
+    Last update: 05 Dec 2026, 15:56
   </sub>
 </p>
