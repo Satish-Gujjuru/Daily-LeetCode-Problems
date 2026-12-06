@@ -20,7 +20,7 @@
 
 | 🧩 Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best Streak |
 |---:|---:|---:|---:|---:|---:|
-| **123** | **96** | **25** | **2** | **5 days** | **18 days** |
+| **124** | **96** | **26** | **2** | **6 days** | **18 days** |
 
 ---
 
@@ -29,15 +29,15 @@
 
 | Metric | Value |
 |---|---:|
-| 🧩 **Problems Solved** | **123** |
-| 🟢 Easy | 96 / 978 |
-| 🟡 Medium | 25 / 2,158 |
-| 🔴 Hard | 2 / 997 |
-| 🎯 Acceptance Rate | **78.2%** |
-| 🔥 Current Streak | **5 days** |
+| 🧩 **Problems Solved** | **124** |
+| 🟢 Easy | 96 / 979 |
+| 🟡 Medium | 26 / 2,160 |
+| 🔴 Hard | 2 / 998 |
+| 🎯 Acceptance Rate | **78.3%** |
+| 🔥 Current Streak | **6 days** |
 | 🏆 Longest Streak | **18 days** |
-| 📅 Active Days | **69** |
-| 📁 Problems in Repository | **49** |
+| 📅 Active Days | **70** |
+| 📁 Problems in Repository | **50** |
 
 ### Difficulty Progress
 
@@ -60,6 +60,7 @@
 
 | Problem | Difficulty | Date |
 |---|---|---|
+| [3860. Resulting String After Adjacent Removals](./3860-resulting-string-after-adjacent-removals) | 🟡 Medium | 2026-12-06 |
 | [1844. Maximum Number of Balls in a Box](./1844-maximum-number-of-balls-in-a-box) | 🟢 Easy | 2026-12-05 |
 | [1604. Least Number of Unique Integers after K Removals](./1604-least-number-of-unique-integers-after-k-removals) | 🟡 Medium | 2026-11-04 |
 | [4116. Minimum Moves to Equal Array Elements III](./4116-minimum-moves-to-equal-array-elements-iii) | 🟢 Easy | 2026-11-03 |
@@ -69,7 +70,6 @@
 | [74. Search a 2D Matrix](./74-search-a-2d-matrix) | 🟡 Medium | 2026-10-15 |
 | [203. Remove Linked List Elements](./203-remove-linked-list-elements) | 🟢 Easy | 2026-10-15 |
 | [18. 4Sum](./18-4sum) | 🟡 Medium | 2026-10-13 |
-| [11. Container With Most Water](./11-container-with-most-water) | 🟡 Medium | 2026-10-12 |
 
 ## 🧩 Problems Solved
 
@@ -110,7 +110,7 @@
 | 4245 | **Count Commas in Range** | Math | [Open](./4245-count-commas-in-range) | 2026-09-08 |
 | 4410 | **Count Integers Appearing in a Single Block** | Array, Hash Table, Counting | [Open](./4410-count-integers-appearing-in-a-single-block) | 2026-09-24 |
 
-### 🟡 Medium (16)
+### 🟡 Medium (17)
 
 | # | Problem | Topics | Solution | Date |
 |---:|---|---|---|---|
@@ -129,6 +129,7 @@
 | 882 | **Peak Index in a Mountain Array** | Array, Binary Search, Ternary Search | [Open](./882-peak-index-in-a-mountain-array) | 2026-09-25 |
 | 957 | **Minimum Add to Make Parentheses Valid** | String, Stack, Greedy, Bracket Sequences | [Open](./957-minimum-add-to-make-parentheses-valid) | 2026-10-07 |
 | 1604 | **Least Number of Unique Integers after K Removals** | Array, Hash Table, Greedy, Sorting | [Open](./1604-least-number-of-unique-integers-after-k-removals) | 2026-11-04 |
+| 3860 | **Resulting String After Adjacent Removals** | String, Stack, Simulation | [Open](./3860-resulting-string-after-adjacent-removals) | 2026-12-06 |
 | 4285 | **Smallest Stable Index II** | Array, Prefix Sum | [Open](./4285-smallest-stable-index-ii) | 2026-09-06 |
 
 ### 🔴 Hard (1)
@@ -145,24 +146,24 @@
 | Array | 31 |
 | Two Pointers | 12 |
 | Sorting | 11 |
+| String | 11 |
 | Math | 11 |
 | Hash Table | 11 |
-| String | 10 |
 | Binary Search | 8 |
 | Bit Manipulation | 7 |
 | Counting | 5 |
+| Stack | 4 |
 | Greedy | 3 |
-| Stack | 3 |
 | Recursion | 3 |
 | Linked List | 3 |
+| Simulation | 3 |
 | Bracket Sequences | 2 |
-| Matrix | 2 |
 
 ## 💻 Languages Used
 
 | Language | Solutions |
 |---|---:|
-| Java | 47 |
+| Java | 48 |
 | Python | 1 |
 
 ## 📅 Last 30 Days
@@ -198,7 +199,7 @@
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
-| 2026-12-06 | 0 |
+| 2026-12-06 | 1 |
 
 ---
 
@@ -213,6 +214,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 06 Dec 2026, 00:24
+    Last update: 06 Dec 2026, 04:37
   </sub>
 </p>
