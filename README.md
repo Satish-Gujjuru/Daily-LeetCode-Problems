@@ -20,7 +20,7 @@
 
 | 🧩 Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best Streak |
 |---:|---:|---:|---:|---:|---:|
-| **126** | **98** | **26** | **2** | **8 days** | **18 days** |
+| **127** | **98** | **27** | **2** | **9 days** | **18 days** |
 
 ---
 
@@ -29,14 +29,14 @@
 
 | Metric | Value |
 |---|---:|
-| 🧩 **Problems Solved** | **126** |
+| 🧩 **Problems Solved** | **127** |
 | 🟢 Easy | 98 / 979 |
-| 🟡 Medium | 26 / 2,160 |
+| 🟡 Medium | 27 / 2,160 |
 | 🔴 Hard | 2 / 999 |
-| 🎯 Acceptance Rate | **77.8%** |
-| 🔥 Current Streak | **8 days** |
+| 🎯 Acceptance Rate | **77.9%** |
+| 🔥 Current Streak | **9 days** |
 | 🏆 Longest Streak | **18 days** |
-| 📅 Active Days | **72** |
+| 📅 Active Days | **73** |
 | 📁 Problems in Repository | **50** |
 
 ### Difficulty Progress
@@ -170,7 +170,6 @@
 
 | Date | Submissions |
 |---|---:|
-| 2026-11-10 | 0 |
 | 2026-11-11 | 0 |
 | 2026-11-12 | 0 |
 | 2026-11-13 | 0 |
@@ -199,7 +198,8 @@
 | 2026-12-06 | 2 |
 | 2026-12-07 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-09 | 0 |
+| 2026-12-09 | 1 |
+| 2026-12-10 | 0 |
 
 ---
 
@@ -214,6 +214,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 09 Dec 2026, 03:51
+    Last update: 10 Dec 2026, 07:48
   </sub>
 </p>
