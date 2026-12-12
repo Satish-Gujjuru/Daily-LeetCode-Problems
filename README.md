@@ -20,7 +20,7 @@
 
 | 🧩 Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best Streak |
 |---:|---:|---:|---:|---:|---:|
-| **129** | **98** | **29** | **2** | **11 days** | **18 days** |
+| **129** | **98** | **29** | **2** | **12 days** | **18 days** |
 
 ---
 
@@ -33,11 +33,11 @@
 | 🟢 Easy | 98 / 979 |
 | 🟡 Medium | 29 / 2,160 |
 | 🔴 Hard | 2 / 999 |
-| 🎯 Acceptance Rate | **78.3%** |
-| 🔥 Current Streak | **11 days** |
+| 🎯 Acceptance Rate | **78.4%** |
+| 🔥 Current Streak | **12 days** |
 | 🏆 Longest Streak | **18 days** |
-| 📅 Active Days | **75** |
-| 📁 Problems in Repository | **50** |
+| 📅 Active Days | **76** |
+| 📁 Problems in Repository | **51** |
 
 ### Difficulty Progress
 
@@ -60,6 +60,7 @@
 
 | Problem | Difficulty | Date |
 |---|---|---|
+| [2752. Sum Multiples](./2752-sum-multiples) | 🟢 Easy | 2026-12-12 |
 | [3860. Resulting String After Adjacent Removals](./3860-resulting-string-after-adjacent-removals) | 🟡 Medium | 2026-12-06 |
 | [1844. Maximum Number of Balls in a Box](./1844-maximum-number-of-balls-in-a-box) | 🟢 Easy | 2026-12-05 |
 | [1604. Least Number of Unique Integers after K Removals](./1604-least-number-of-unique-integers-after-k-removals) | 🟡 Medium | 2026-11-04 |
@@ -69,11 +70,10 @@
 | [2210. Find Target Indices After Sorting Array](./2210-find-target-indices-after-sorting-array) | 🟢 Easy | 2026-10-19 |
 | [74. Search a 2D Matrix](./74-search-a-2d-matrix) | 🟡 Medium | 2026-10-15 |
 | [203. Remove Linked List Elements](./203-remove-linked-list-elements) | 🟢 Easy | 2026-10-15 |
-| [18. 4Sum](./18-4sum) | 🟡 Medium | 2026-10-13 |
 
 ## 🧩 Problems Solved
 
-### 🟢 Easy (32)
+### 🟢 Easy (33)
 
 | # | Problem | Topics | Solution | Date |
 |---:|---|---|---|---|
@@ -102,6 +102,7 @@
 | 2210 | **Find Target Indices After Sorting Array** | Array, Binary Search, Sorting | [Open](./2210-find-target-indices-after-sorting-array) | 2026-10-19 |
 | 2427 | **First Letter to Appear Twice** | Hash Table, String, Bit Manipulation, Counting | [Open](./2427-first-letter-to-appear-twice) | 2026-09-27 |
 | 2502 | **Sort the People** | Array, Hash Table, String, Sorting | [Open](./2502-sort-the-people) | 2026-09-19 |
+| 2752 | **Sum Multiples** | Math | [Open](./2752-sum-multiples) | 2026-12-12 |
 | 2844 | **Sum of Squares of Special Elements ** | Array, Enumeration | [Open](./2844-sum-of-squares-of-special-elements) | 2026-10-12 |
 | 3321 | **Type of Triangle** | Array, Math, Sorting, Polygons | [Open](./3321-type-of-triangle) | 2026-09-28 |
 | 3811 | **Reverse Degree of a String** | String, Simulation | [Open](./3811-reverse-degree-of-a-string) | 2026-09-20 |
@@ -145,9 +146,9 @@
 |---|---:|
 | Array | 31 |
 | Two Pointers | 12 |
+| Math | 12 |
 | Sorting | 11 |
 | String | 11 |
-| Math | 11 |
 | Hash Table | 11 |
 | Binary Search | 8 |
 | Bit Manipulation | 7 |
@@ -163,7 +164,7 @@
 
 | Language | Solutions |
 |---|---:|
-| Java | 48 |
+| Java | 49 |
 | Python | 1 |
 
 ## 📅 Last 30 Days
@@ -199,7 +200,7 @@
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 2 |
-| 2026-12-12 | 0 |
+| 2026-12-12 | 1 |
 
 ---
 
@@ -214,6 +215,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 12 Dec 2026, 09:50
+    Last update: 12 Dec 2026, 16:34
   </sub>
 </p>
