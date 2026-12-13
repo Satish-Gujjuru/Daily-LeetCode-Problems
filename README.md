@@ -30,9 +30,9 @@
 | Metric | Value |
 |---|---:|
 | 🧩 **Problems Solved** | **129** |
-| 🟢 Easy | 98 / 979 |
-| 🟡 Medium | 29 / 2,160 |
-| 🔴 Hard | 2 / 999 |
+| 🟢 Easy | 98 / 980 |
+| 🟡 Medium | 29 / 2,162 |
+| 🔴 Hard | 2 / 1,000 |
 | 🎯 Acceptance Rate | **78.4%** |
 | 🔥 Current Streak | **12 days** |
 | 🏆 Longest Streak | **18 days** |
@@ -171,7 +171,6 @@
 
 | Date | Submissions |
 |---|---:|
-| 2026-11-13 | 0 |
 | 2026-11-14 | 0 |
 | 2026-11-15 | 0 |
 | 2026-11-16 | 0 |
@@ -201,6 +200,7 @@
 | 2026-12-10 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 0 |
 
 ---
 
@@ -215,6 +215,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 12 Dec 2026, 16:34
+    Last update: 13 Dec 2026, 07:40
   </sub>
 </p>
