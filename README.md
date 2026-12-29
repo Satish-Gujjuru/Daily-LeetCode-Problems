@@ -20,7 +20,7 @@
 
 | 🧩 Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best Streak |
 |---:|---:|---:|---:|---:|---:|
-| **131** | **99** | **30** | **2** | **1 days** | **18 days** |
+| **132** | **99** | **31** | **2** | **2 days** | **18 days** |
 
 ---
 
@@ -29,15 +29,15 @@
 
 | Metric | Value |
 |---|---:|
-| 🧩 **Problems Solved** | **131** |
+| 🧩 **Problems Solved** | **132** |
 | 🟢 Easy | 99 / 983 |
-| 🟡 Medium | 30 / 2,168 |
+| 🟡 Medium | 31 / 2,168 |
 | 🔴 Hard | 2 / 1,005 |
-| 🎯 Acceptance Rate | **78.4%** |
-| 🔥 Current Streak | **1 days** |
+| 🎯 Acceptance Rate | **78.5%** |
+| 🔥 Current Streak | **2 days** |
 | 🏆 Longest Streak | **18 days** |
-| 📅 Active Days | **80** |
-| 📁 Problems in Repository | **51** |
+| 📅 Active Days | **81** |
+| 📁 Problems in Repository | **52** |
 
 ### Difficulty Progress
 
@@ -60,6 +60,7 @@
 
 | Problem | Difficulty | Date |
 |---|---|---|
+| [443. String Compression](./443-string-compression) | 🟡 Medium | 2026-12-29 |
 | [2752. Sum Multiples](./2752-sum-multiples) | 🟢 Easy | 2026-12-12 |
 | [3860. Resulting String After Adjacent Removals](./3860-resulting-string-after-adjacent-removals) | 🟡 Medium | 2026-12-06 |
 | [1844. Maximum Number of Balls in a Box](./1844-maximum-number-of-balls-in-a-box) | 🟢 Easy | 2026-12-05 |
@@ -69,7 +70,6 @@
 | [234. Palindrome Linked List](./234-palindrome-linked-list) | 🟢 Easy | 2026-10-22 |
 | [2210. Find Target Indices After Sorting Array](./2210-find-target-indices-after-sorting-array) | 🟢 Easy | 2026-10-19 |
 | [74. Search a 2D Matrix](./74-search-a-2d-matrix) | 🟡 Medium | 2026-10-15 |
-| [203. Remove Linked List Elements](./203-remove-linked-list-elements) | 🟢 Easy | 2026-10-15 |
 
 ## 🧩 Problems Solved
 
@@ -111,7 +111,7 @@
 | 4245 | **Count Commas in Range** | Math | [Open](./4245-count-commas-in-range) | 2026-09-08 |
 | 4410 | **Count Integers Appearing in a Single Block** | Array, Hash Table, Counting | [Open](./4410-count-integers-appearing-in-a-single-block) | 2026-09-24 |
 
-### 🟡 Medium (17)
+### 🟡 Medium (18)
 
 | # | Problem | Topics | Solution | Date |
 |---:|---|---|---|---|
@@ -126,6 +126,7 @@
 | 137 | **Single Number II** | Array, Bit Manipulation | [Open](./137-single-number-ii) | 2026-09-24 |
 | 167 | **Two Sum II - Input Array Is Sorted** | Array, Two Pointers, Binary Search | [Open](./167-two-sum-ii-input-array-is-sorted) | 2026-09-22 |
 | 260 | **Single Number III** | Array, Bit Manipulation | [Open](./260-single-number-iii) | 2026-09-24 |
+| 443 | **String Compression** | Two Pointers, String | [Open](./443-string-compression) | 2026-12-29 |
 | 633 | **Sum of Square Numbers** | Math, Two Pointers, Binary Search | [Open](./633-sum-of-square-numbers) | 2026-10-07 |
 | 882 | **Peak Index in a Mountain Array** | Array, Binary Search, Ternary Search | [Open](./882-peak-index-in-a-mountain-array) | 2026-09-25 |
 | 957 | **Minimum Add to Make Parentheses Valid** | String, Stack, Greedy, Bracket Sequences | [Open](./957-minimum-add-to-make-parentheses-valid) | 2026-10-07 |
@@ -145,10 +146,10 @@
 | Topic | Problems |
 |---|---:|
 | Array | 31 |
-| Two Pointers | 12 |
+| Two Pointers | 13 |
+| String | 12 |
 | Math | 12 |
 | Sorting | 11 |
-| String | 11 |
 | Hash Table | 11 |
 | Binary Search | 8 |
 | Bit Manipulation | 7 |
@@ -164,7 +165,7 @@
 
 | Language | Solutions |
 |---|---:|
-| Java | 49 |
+| Java | 50 |
 | Python | 1 |
 
 ## 📅 Last 30 Days
@@ -200,7 +201,7 @@
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
 | 2026-12-28 | 1 |
-| 2026-12-29 | 0 |
+| 2026-12-29 | 1 |
 
 ---
 
@@ -215,6 +216,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 29 Dec 2026, 02:02
+    Last update: 29 Dec 2026, 11:54
   </sub>
 </p>
