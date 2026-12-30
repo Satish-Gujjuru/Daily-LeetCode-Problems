@@ -20,7 +20,7 @@
 
 | 🧩 Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best Streak |
 |---:|---:|---:|---:|---:|---:|
-| **132** | **99** | **31** | **2** | **2 days** | **18 days** |
+| **133** | **100** | **31** | **2** | **3 days** | **18 days** |
 
 ---
 
@@ -29,21 +29,21 @@
 
 | Metric | Value |
 |---|---:|
-| 🧩 **Problems Solved** | **132** |
-| 🟢 Easy | 99 / 983 |
+| 🧩 **Problems Solved** | **133** |
+| 🟢 Easy | 100 / 983 |
 | 🟡 Medium | 31 / 2,168 |
 | 🔴 Hard | 2 / 1,006 |
-| 🎯 Acceptance Rate | **78.5%** |
-| 🔥 Current Streak | **2 days** |
+| 🎯 Acceptance Rate | **78.6%** |
+| 🔥 Current Streak | **3 days** |
 | 🏆 Longest Streak | **18 days** |
-| 📅 Active Days | **81** |
-| 📁 Problems in Repository | **52** |
+| 📅 Active Days | **82** |
+| 📁 Problems in Repository | **53** |
 
 ### Difficulty Progress
 
 | Difficulty | Progress | Completion |
 |---|---|---:|
-| 🟢 Easy | `██░░░░░░░░░░░░░░░░░░░░░░` | 10.1% |
+| 🟢 Easy | `██░░░░░░░░░░░░░░░░░░░░░░` | 10.2% |
 | 🟡 Medium | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1.4% |
 | 🔴 Hard | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0.2% |
 
@@ -60,6 +60,7 @@
 
 | Problem | Difficulty | Date |
 |---|---|---|
+| [2163. Kth Distinct String in an Array](./2163-kth-distinct-string-in-an-array) | 🟢 Easy | 2026-12-30 |
 | [443. String Compression](./443-string-compression) | 🟡 Medium | 2026-12-29 |
 | [2752. Sum Multiples](./2752-sum-multiples) | 🟢 Easy | 2026-12-12 |
 | [3860. Resulting String After Adjacent Removals](./3860-resulting-string-after-adjacent-removals) | 🟡 Medium | 2026-12-06 |
@@ -69,11 +70,10 @@
 | [908. Middle of the Linked List](./908-middle-of-the-linked-list) | 🟢 Easy | 2026-10-24 |
 | [234. Palindrome Linked List](./234-palindrome-linked-list) | 🟢 Easy | 2026-10-22 |
 | [2210. Find Target Indices After Sorting Array](./2210-find-target-indices-after-sorting-array) | 🟢 Easy | 2026-10-19 |
-| [74. Search a 2D Matrix](./74-search-a-2d-matrix) | 🟡 Medium | 2026-10-15 |
 
 ## 🧩 Problems Solved
 
-### 🟢 Easy (33)
+### 🟢 Easy (34)
 
 | # | Problem | Topics | Solution | Date |
 |---:|---|---|---|---|
@@ -99,6 +99,7 @@
 | 1833 | **Find the Highest Altitude** | Array, Prefix Sum | [Open](./1833-find-the-highest-altitude) | 2026-09-28 |
 | 1844 | **Maximum Number of Balls in a Box** | Hash Table, Math, Counting | [Open](./1844-maximum-number-of-balls-in-a-box) | 2026-12-05 |
 | 1950 | **Sign of the Product of an Array** | Array, Math | [Open](./1950-sign-of-the-product-of-an-array) | 2026-09-28 |
+| 2163 | **Kth Distinct String in an Array** | Array, Hash Table, String, Counting | [Open](./2163-kth-distinct-string-in-an-array) | 2026-12-30 |
 | 2210 | **Find Target Indices After Sorting Array** | Array, Binary Search, Sorting | [Open](./2210-find-target-indices-after-sorting-array) | 2026-10-19 |
 | 2427 | **First Letter to Appear Twice** | Hash Table, String, Bit Manipulation, Counting | [Open](./2427-first-letter-to-appear-twice) | 2026-09-27 |
 | 2502 | **Sort the People** | Array, Hash Table, String, Sorting | [Open](./2502-sort-the-people) | 2026-09-19 |
@@ -145,15 +146,15 @@
 
 | Topic | Problems |
 |---|---:|
-| Array | 31 |
+| Array | 32 |
 | Two Pointers | 13 |
-| String | 12 |
+| String | 13 |
 | Math | 12 |
+| Hash Table | 12 |
 | Sorting | 11 |
-| Hash Table | 11 |
 | Binary Search | 8 |
 | Bit Manipulation | 7 |
-| Counting | 5 |
+| Counting | 6 |
 | Stack | 4 |
 | Greedy | 3 |
 | Recursion | 3 |
@@ -165,14 +166,13 @@
 
 | Language | Solutions |
 |---|---:|
-| Java | 50 |
+| Java | 51 |
 | Python | 1 |
 
 ## 📅 Last 30 Days
 
 | Date | Submissions |
 |---|---:|
-| 2026-11-30 | 0 |
 | 2026-12-01 | 2 |
 | 2026-12-02 | 2 |
 | 2026-12-03 | 1 |
@@ -202,6 +202,7 @@
 | 2026-12-27 | 0 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ---
 
@@ -216,6 +217,6 @@
   <sub>
     🤖 Automatically updated by GitHub Actions
     <br>
-    Last update: 29 Dec 2026, 23:51
+    Last update: 30 Dec 2026, 10:31
   </sub>
 </p>
